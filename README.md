@@ -1,3 +1,6 @@
+# About me
+
+
 # Director Tenure and Board Refreshment
 An empirical analysis of how board director tenure and board turnover relate to earnings quality (accrual magnitude) and subsequent stock performance across U.S. non-financial firms.
 
