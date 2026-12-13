@@ -1,5 +1,5 @@
 # About me
-
+Year 5 student, majoring in accounting. I like playing video games. I am actually interested in coding, but it is a big challenge for me, not as easy as I think. I still do not know what to do in my future, still a little bit confuse, but thank you for being so nice and understanding to all of us. Also thank you for trying the best to held the guest lectures for us. 
 
 # Director Tenure and Board Refreshment
 An empirical analysis of how board director tenure and board turnover relate to earnings quality (accrual magnitude) and subsequent stock performance across U.S. non-financial firms.
